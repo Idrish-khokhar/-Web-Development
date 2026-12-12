@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Song Request</title>
+    <link rel="stylesheet" href="request.css">
+</head>
+<body>
+    <div class="form-container">
+        <h1>Song Request</h1>
+        <p>Request your favorite song and we'll play it for you!</p>
+        
+        <form action="./index.html" method="POST" class="song-request-form">
+            <label for="song-name">Song Name:</label>
+            <input type="text" id="song-name" name="song-name" placeholder="Enter song name" required>
+
+            <label for="genre">Select Genre:</label>
+            <select id="genre" name="genre" required>
+                <option value="" disabled selected>Select Genre</option>
+                <option value="pop">Pop</option>
+                <option value="rock">Rock</option>
+                <option value="jazz">Jazz</option>
+                <option value="classical">Classical</option>
+                <option value="hip-hop">Hip-Hop</option>
+            </select>
+
+            <button type="submit" class="submit-btn">Submit Request</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

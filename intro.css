@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    height: 100vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Container for intro */
+.intro-container {
+    text-align: center;
+    opacity: 0;
+    animation: fadeIn 3s forwards;
+    position: relative;
+}
+
+/* Animation for intro */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Styling for text */
+.intro-text h1 {
+    font-size: 60px;
+    margin-bottom: 30px;
+    font-weight: 700;
+    color: #800080; /* Purple color */
+    animation: textAnimation 3s ease-in-out;
+}
+
+.intro-text p {
+    font-size: 24px;
+    margin-bottom: 40px;
+    font-weight: 300;
+    color: #b8a7d1; /* Light purple color */
+    animation: textAnimation 6s ease-out;
+}
+
+.intro-text img {
+    animation: textAnimation 6s ease-out;
+}
+
+/* Animation for text */
+@keyframes textAnimation {
+    0% {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Button styling */
+.btn {
+    padding: 20px 40px;
+    background-color: #800080; /* Purple color */
+    color: white;
+    font-size: 24px;
+    text-decoration: none;
+    border-radius: 50px;
+    box-shadow: 0 5px 15px rgba(128, 0, 128, 0.5);
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 1;
+}
+
+/* Button hover effect */
+.btn:hover {
+    background-color: #9b59b6; /* Lighter purple */
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(128, 0, 128, 0.7);
+}
+
+/* Button container */
+.button-container {
+    margin-top: 50px;
+}
+
+/* Make sure button isn't affected by transitions */
+.btn {
+    z-index: 1;
+}
+
+/* Ensure smooth transition for body background */
+body {
+    transition: background-color 0.5s ease-in-out;
+}
